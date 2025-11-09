@@ -1,0 +1,9 @@
+.default_btn {
+  width: 150px;
+  padding: 10px;
+  border: 2px solid var(--color-3);
+  border-radius: 1px;
+  font-size: 1.6rem;
+  font-weight: normal;
+  text-align: center;
+}

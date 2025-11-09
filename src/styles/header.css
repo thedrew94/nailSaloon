@@ -1,0 +1,153 @@
+.header {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  min-height: 800px;
+  display: flex;
+}
+
+.header_left,
+.header_right {
+  position: relative;
+  z-index: 1;
+  /* each child takes exactly 50% of the space */
+  flex: 1 1 50%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.header_left {
+  display: flex;
+  align-items: flex-end;
+  padding: 0 0 100px 50px;
+}
+
+.header_cta {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.header_cta h2 {
+  font-size: 5.5rem;
+  font-weight: normal;
+  line-height: 5.5rem;
+}
+
+.header_left::before {
+  content: "NAILS";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  color: var(--color-5);
+  font-size: 30vh;
+  line-height: 100%;
+  letter-spacing: 0;
+  writing-mode: sideways-lr;
+  text-align: center;
+  /* Stacks letters vertically without rotation */
+  /* text-orientation: upright; */
+}
+
+.header_cta {
+}
+
+.header_middle {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 600px;
+  background-color: var(--color-4);
+  border: 8px solid var(--color-1);
+  border-radius: 140px;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.header_middle picture {
+  width: 100%;
+  height: 100%;
+}
+
+.header_middle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header_right {
+  background-color: var(--color-2);
+}
+
+.header_right::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/nails.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.1;
+  transform: scaleX(-1);
+  filter: blur(3px);
+  user-select: none;
+  pointer-events: none;
+}
+
+.header_navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 35px;
+  padding: 25px;
+}
+
+.header_navbar li {
+  font-size: 1.8rem;
+}
+
+.header_artist {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transform: translate(-25%, -50%);
+}
+
+.header_artist h5 {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+.header_artist h6 {
+  font-size: 1.8rem;
+  font-weight: normal;
+}
+
+.floral_bg {
+  position: absolute;
+  bottom: -150px;
+  left: -10px;
+  width: 120%;
+  min-width: 120%;
+  opacity: 1;
+  filter: sepia(1) hue-rotate(-50deg);
+  transform: scaleY(-1) rotate(30deg);
+  user-select: none;
+  pointer-events: none;
+}
