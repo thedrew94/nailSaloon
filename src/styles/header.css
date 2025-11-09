@@ -48,15 +48,13 @@
   align-items: flex-end;
   color: var(--color-5);
   font-size: 30vh;
+  font-size: clamp(23rem, 30vh, 30vh);
   line-height: 100%;
   letter-spacing: 0;
   writing-mode: sideways-lr;
   text-align: center;
   /* Stacks letters vertically without rotation */
   /* text-orientation: upright; */
-}
-
-.header_cta {
 }
 
 .header_middle {
@@ -91,7 +89,7 @@
 .header_right::before {
   content: "";
   position: absolute;
-  z-index: -1;
+  z-index: -2;
   top: 0;
   left: 0;
   width: 100%;
@@ -134,20 +132,21 @@
   font-size: 2.4rem;
   font-weight: bold;
 }
+
 .header_artist h6 {
   font-size: 1.8rem;
   font-weight: normal;
 }
 
-.floral_bg {
+/* .floral_bg {
   position: absolute;
   bottom: -150px;
   left: -10px;
-  width: 120%;
-  min-width: 120%;
+  width: 110%;
+  min-width: 110%;
   opacity: 1;
   filter: sepia(1) hue-rotate(-50deg);
   transform: scaleY(-1) rotate(30deg);
   user-select: none;
   pointer-events: none;
-}
+} */

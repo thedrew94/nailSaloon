@@ -29,15 +29,19 @@ export default function Header() {
           <h6>Nail Artist:</h6>
           <h5>Andrea Cernat</h5>
         </div>
-        <img
-          src={floralBg}
-          alt="Floral background"
-          loading="eager"
-          decoding="sync"
-          fetchPriority="high"
-          draggable={false}
-          className="floral_bg"
-        />
+        {/* <div className="">
+          <picture>
+            <img
+              src={floralBg}
+              alt="Floral background"
+              loading="eager"
+              decoding="sync"
+              fetchPriority="high"
+              draggable={false}
+              className="floral_bg"
+            />
+          </picture>
+        </div> */}
       </div>
     </div>
   );
